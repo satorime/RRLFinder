@@ -17,7 +17,11 @@ export const metadata: Metadata = {
     "OpenAlex",
     "AI writing",
   ],
-  authors: [{ name: "RRL Finder" }],
+  authors: [{ name: "Brix Bitayo" }],
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+  },
   openGraph: {
     title: "RRL Finder - AI-Powered Research Literature Review",
     description:

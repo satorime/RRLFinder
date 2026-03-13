@@ -32,7 +32,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <Link
-            href="https://github.com"
+            href="https://github.com/satorime"
             target="_blank"
             rel="noopener noreferrer"
           >
