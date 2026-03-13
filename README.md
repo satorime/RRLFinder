@@ -87,16 +87,7 @@ OPENALEX_MAILTO=you@email.com
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
 ---
-
-## Deployment (Vercel)
-
-1. Push your code to GitHub
-2. Import the repo at [vercel.com/new](https://vercel.com/new)
-3. Add the environment variables from `.env.local` in the Vercel dashboard under **Settings → Environment Variables**
-4. Deploy
 
 The `vercel.json` cron job (`/api/keepalive`) will automatically run daily to keep Supabase active.
 
